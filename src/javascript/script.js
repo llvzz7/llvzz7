@@ -2,7 +2,7 @@ const photoGrid = document.querySelector('.photo-grid-container');
 const photoDateElement = document.querySelector('.photo-date');
 
 const imageUrls = [
-    '../public/imagens/1.png',
+    '../assets/imagens/1.png',
 ];
 
 function addPhoto(imageUrl) {
